@@ -1,0 +1,6 @@
+Python sanal ortamı (venv) bu klasörde oluşur.
+
+İlk kurulum — proje kökünden:
+  npm run setup
+
+backend/venv klasörünü başka bilgisayardan kopyalamayın.

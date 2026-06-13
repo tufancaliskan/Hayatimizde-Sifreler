@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Brand palette: #111844 · #4B5694 · #7288AE · #EAE0CF */
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Orbitron", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-dark: #111844;
+  --color-brand-mid: #4b5694;
+  --color-brand-light: #7288ae;
+  --color-brand-cream: #eae0cf;
+  --color-brand-danger: #c45c6a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-dark text-brand-cream font-sans antialiased min-h-screen;
+    background-image:
+      radial-gradient(ellipse 70% 45% at 50% -10%, rgba(75, 86, 148, 0.35), transparent),
+      radial-gradient(ellipse 50% 35% at 100% 80%, rgba(114, 136, 174, 0.12), transparent);
+  }
+
+  ::selection {
+    @apply bg-brand-mid/60 text-brand-cream;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-5xl px-4 sm:px-6;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-bold text-brand-cream sm:text-3xl;
+  }
+
+  .section-subtitle {
+    @apply mt-2 text-sm leading-relaxed text-brand-light sm:text-base;
+  }
+}
+
+@layer utilities {
+  .border-glow {
+    box-shadow: 0 0 16px rgba(114, 136, 174, 0.18), inset 0 1px 0 rgba(234, 224, 207, 0.05);
+  }
+}
